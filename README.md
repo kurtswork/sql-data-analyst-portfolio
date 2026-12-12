@@ -13,19 +13,19 @@ I am an aspiring Data Analyst and this project aims to demonstrate my knowledge 
 
 ## Projects
 
-### 1. Credit Risk Analysis
+### 1. [Credit Risk Analysis](./01-credit-risk-analysis/)
 Analyzing loan data to identify borrower
 characteristics associated with loan defaults.
 
 Status: In Progress
 
-### 2. E-commerce Sales Analysis
+### 2. [E-commerce Sales Analysis](./02-ecommerce-sales-analysis/)
 Analyzing sales performance, revenue,
 and customer purchasing behavior.
 
 Status: Planned
 
-### 3. Customer Retention Analysis
+### 3. [Customer Retention Analysis](./03-customer-retention-analysis/)
 Investigating customer retention,
 repeat purchases, and customer behavior.
 
