@@ -1,23 +1,38 @@
-# sql-data-analyst-portfolio
-SQL scenarios that demonstrate my data analysis and problem-solving skills
+# SQL Data Analyst Portfolio
 
-## Overview
+Welcome to my SQL portfolio!
 
-This project analyzes loan application data to identify patters associated with loan defaults.
+I am an aspiring Data Analyst and this project aims to demonstrate my knowledge and skills in problem solving and data analysis through the use of SQL.
 
-## Objectives
+## Technical Skills
 
-- Calculate the overall loan default rate.
-- Analyze default rates by income group.
-- Investigate the relationship between credit
-  scores and loan defaults.
+- SQL (PostgreSQL)
+- Data Cleaning
+- Data Analysis
+- Excel
 
-## Tools Used
+## Projects
+
+### 1. Credit Risk Analysis
+Analyzing loan data to identify borrower
+characteristics associated with loan defaults.
+
+Status: In Progress
+
+### 2. E-commerce Sales Analysis
+Analyzing sales performance, revenue,
+and customer purchasing behavior.
+
+Status: Planned
+
+### 3. Customer Retention Analysis
+Investigating customer retention,
+repeat purchases, and customer behavior.
+
+Status: Planned
+
+## Tools
 
 - PostgreSQL
-- SQL
+- DBeaver
 - GitHub
-
-## Project Status
-
-In Progress
